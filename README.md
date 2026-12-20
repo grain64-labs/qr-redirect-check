@@ -1,12 +1,14 @@
 # qr-redirect-check
 
+Part of QR codes and short, which makes QR codes and short links that keep redirecting and that you can repoint without reprinting: https://grain64.com/qrcodesandshort/
+
 Is a printed QR code or short link still working? Many "dynamic" QR codes point at a vendor's
 redirect server, and the vendor can switch them off when a trial or subscription ends. This tool
 follows the code's address hop by hop and tells you whether it still reaches a page, and which
 vendor's server sits in the middle.
 
 **Only have a photo of the code?** Check it in your browser, nothing to install:
-https://qrcodesandshort.grain64.com/check
+https://grain64.com/qrcodesandshort/check
 
 ## Run it
 
@@ -21,6 +23,7 @@ node check.mjs https://qrco.de/abc
 
 Dead: the code does not reach a working page. (the vendor's page says the code is unavailable)
 Vendor: QR Code Generator.
+Only have a photo of the code? Check it in a browser: https://grain64.com/qrcodesandshort/check
 ```
 
 Verdicts: `working`, `vendor` (works, but runs through a vendor's server), `dead`, `unsure` (the
@@ -44,4 +47,4 @@ vendor's page that names it.
 
 `node --test` (offline: every request is simulated).
 
-Apache-2.0. The same code runs https://qrcodesandshort.grain64.com/check.
+Apache-2.0. The same code runs the browser check at https://grain64.com/qrcodesandshort/check.

@@ -61,7 +61,7 @@ export async function run(argv, out = console.log, deps = {}) {
     out("");
     out(SAY[v.verdict] + (v.reason ? ` (${REASON[v.reason] || v.reason})` : ""));
     if (v.vendor) out(`Vendor: ${v.vendor}${v.endsOnVendorSite ? ", and the chain ends on the vendor's own site" : ""}.`);
-    out("Only have a photo of the code? Check it in a browser: https://qrcodesandshort.grain64.com/check");
+    out("Only have a photo of the code? Check it in a browser: https://grain64.com/qrcodesandshort/check");
   }
   return v.verdict === "dead" ? 1 : v.verdict === "working" || v.verdict === "vendor" ? 0 : 2;
 }

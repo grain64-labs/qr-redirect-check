@@ -31,7 +31,7 @@ test("prints the hops and the verdict, exit 0 when it works", async () => {
   assert.match(c.text(), /1\. qrco\.de {2}302/);
   assert.match(c.text(), /2\. shop\.example\.com {2}200/);
   assert.match(c.text(), /Vendor: QR Code Generator/);
-  assert.match(c.text(), /grain64\.com\/check/);
+  assert.match(c.text(), /https:\/\/grain64\.com\/qrcodesandshort\/check/);
 });
 
 test("exit 1 when dead, 2 when refused, --json gives the verdict", async () => {

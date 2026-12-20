@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "Follow the redirect chain behind a QR code or short link and say whether it still works, and which dynamic-QR vendor controls it.",
   "license": "Apache-2.0",
-  "homepage": "https://qrcodesandshort.grain64.com/check",
+  "homepage": "https://grain64.com/qrcodesandshort/",
   "bin": { "qr-redirect-check": "check.mjs" },
   "main": "core.mjs",
   "files": ["check.mjs", "core.mjs", "vendors.mjs", "vendor-domains.json", "build.mjs"],

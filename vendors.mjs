@@ -24,8 +24,8 @@ export default {
       "host": "q-r.to",
       "vendor": "QR Code Generator",
       "vendorSite": "qr-code-generator.com",
-      "source": "https://support.qr-code-generator.com/hc/it/articles/7664232533133",
-      "sourceQuote": "Why are there different short URLs http://q-r.to and http://l.ead.me (help-center article title)",
+      "source": "https://support.qr-code-generator.com/hc/en-us/articles/7665669262989-How-do-I-set-up-my-own-domain",
+      "sourceQuote": "Set a CNAME-Record to our domain (cname.q-r.to)",
       "seen": "2026-12-06",
       "unavailable": {
         "signatures": [
@@ -41,8 +41,8 @@ export default {
       "host": "l.ead.me",
       "vendor": "QR Code Generator",
       "vendorSite": "qr-code-generator.com",
-      "source": "https://support.qr-code-generator.com/hc/it/articles/7664232533133",
-      "sourceQuote": "Why are there different short URLs http://q-r.to and http://l.ead.me (help-center article title)",
+      "source": "https://support.qr-code-generator.com/hc/en-us/articles/7664232533133-Why-did-a-QR-Code-or-link-bring-me-to-the-Help-Center",
+      "sourceQuote": "Each short URL has both a domain (qrco.de, l.ead.me, etc.) and a back-half.",
       "seen": "2026-12-06",
       "unavailable": {
         "signatures": [

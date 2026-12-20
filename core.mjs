@@ -1,6 +1,6 @@
 // Follows the address a QR code or short link holds, hop by hop, and says whether it still works
 // and which dynamic-QR vendor controls it. Runs in Node 18+ and in Cloudflare Workers (the same file
-// serves https://qrcodesandshort.grain64.com/check).
+// serves https://grain64.com/qrcodesandshort/check).
 // Rules: http/https only; raw IPs, localhost and private names refused before any fetch and at every
 // hop; 5 s per hop; 10 hops. Bodies are not read, except up to 64 KB of a 200 page on a listed
 // vendor host, matched against that vendor's recorded "code unavailable" text and then dropped.
@@ -17,7 +17,7 @@ export const OFF_SIGNATURES = DATA.domains.filter((d) => d.unavailable).reduce((
 export const PEEK_BYTES = 65536;
 export const MAX_HOPS = 10;
 export const HOP_TIMEOUT_MS = 5000;
-export const UA = "QRcodesandshort-check/1.0 (+https://qrcodesandshort.grain64.com/check)";
+export const UA = "QRcodesandshort-check/1.0 (+https://grain64.com/qrcodesandshort/check)";
 
 const under = (host, d) => host === d || host.endsWith("." + d);
 export const vendorOf = (host) => VENDORS.find((v) => under(host, v.host)) || null;
